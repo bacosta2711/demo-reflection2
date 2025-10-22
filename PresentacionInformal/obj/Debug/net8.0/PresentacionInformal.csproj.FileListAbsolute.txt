@@ -1,0 +1,11 @@
+/Users/bacosta/Documents/CLASES/PresentacionInformal/PresentacionInformal/bin/Debug/net8.0/PresentacionInformal.deps.json
+/Users/bacosta/Documents/CLASES/PresentacionInformal/PresentacionInformal/bin/Debug/net8.0/PresentacionInformal.dll
+/Users/bacosta/Documents/CLASES/PresentacionInformal/PresentacionInformal/bin/Debug/net8.0/PresentacionInformal.pdb
+/Users/bacosta/Documents/CLASES/PresentacionInformal/PresentacionInformal/obj/Debug/net8.0/PresentacionInformal.GeneratedMSBuildEditorConfig.editorconfig
+/Users/bacosta/Documents/CLASES/PresentacionInformal/PresentacionInformal/obj/Debug/net8.0/PresentacionInformal.AssemblyInfoInputs.cache
+/Users/bacosta/Documents/CLASES/PresentacionInformal/PresentacionInformal/obj/Debug/net8.0/PresentacionInformal.AssemblyInfo.cs
+/Users/bacosta/Documents/CLASES/PresentacionInformal/PresentacionInformal/obj/Debug/net8.0/PresentacionInformal.csproj.CoreCompileInputs.cache
+/Users/bacosta/Documents/CLASES/PresentacionInformal/PresentacionInformal/obj/Debug/net8.0/PresentacionInformal.dll
+/Users/bacosta/Documents/CLASES/PresentacionInformal/PresentacionInformal/obj/Debug/net8.0/refint/PresentacionInformal.dll
+/Users/bacosta/Documents/CLASES/PresentacionInformal/PresentacionInformal/obj/Debug/net8.0/PresentacionInformal.pdb
+/Users/bacosta/Documents/CLASES/PresentacionInformal/PresentacionInformal/obj/Debug/net8.0/ref/PresentacionInformal.dll
